@@ -1,0 +1,286 @@
+{
+  "account": {
+    "email": "sanskar0912gharal@gmail.com",
+    "balance": 29500,
+    "minBalance": 5000,
+    "createdAt": "2026-01-17T05:44:35.639Z"
+  },
+  "transactions": [
+    {
+      "id": "beae73e3-c6c4-4230-86c3-fbe8b19dfef4",
+      "type": "expense",
+      "amount": 9000,
+      "category": "travelling",
+      "note": "",
+      "metadata": {},
+      "date": "2026-01-17T05:45:45.332Z"
+    },
+    {
+      "id": "c29b87cd-86ab-4372-aa7d-45afdc16e1fc",
+      "type": "expense",
+      "amount": 6000,
+      "category": "groceries",
+      "note": "",
+      "metadata": {},
+      "date": "2026-01-17T05:45:29.157Z"
+    },
+    {
+      "id": "15b2f21e-9e9c-458b-9100-1cccfc47a038",
+      "type": "expense",
+      "amount": 5500,
+      "category": "gym",
+      "note": "lifestyle",
+      "metadata": {},
+      "date": "2026-01-17T05:45:17.498Z"
+    },
+    {
+      "id": "830eae88-c17c-4256-9004-d68c8a9ee9b8",
+      "type": "invest",
+      "amount": 10000,
+      "category": "investment",
+      "note": "Buy BLUEMF",
+      "date": "2025-12-14T09:13:01.867Z",
+      "metadata": {
+        "symbol": "BLUEMF",
+        "units": 66.5335994677312
+      }
+    },
+    {
+      "id": "b6bcd0ec-f0b5-4b99-a932-2e653f81e9e1",
+      "type": "expense",
+      "amount": 5000,
+      "category": "clothes",
+      "note": "",
+      "metadata": {},
+      "date": "2025-12-14T09:11:38.579Z"
+    },
+    {
+      "id": "1c94cb5b-81aa-41de-bbfc-2e03a08aa506",
+      "type": "invest",
+      "amount": 1500,
+      "category": "investment",
+      "note": "Buy NITYA.IN",
+      "date": "2025-12-14T05:43:29.036Z",
+      "metadata": {
+        "symbol": "NITYA.IN",
+        "units": 1.2494793835901707
+      }
+    },
+    {
+      "id": "8064e799-24d5-4d09-bc85-176199bd9799",
+      "type": "expense",
+      "amount": 500,
+      "category": "creatine",
+      "note": "lifestyle",
+      "metadata": {},
+      "date": "2025-12-14T05:42:26.026Z"
+    },
+    {
+      "id": "1626e58d-e7a0-4820-8f9d-594d9f04d849",
+      "type": "invest",
+      "amount": 1000,
+      "category": "investment",
+      "note": "Buy BLUEMF",
+      "date": "2025-12-12T15:10:06.292Z",
+      "metadata": {
+        "symbol": "BLUEMF",
+        "units": 6.6533599467731195
+      }
+    },
+    {
+      "id": "68376f6b-1596-4477-9f78-ecc6d7f98629",
+      "type": "expense",
+      "amount": 10000,
+      "category": "travelling",
+      "note": "trip",
+      "metadata": {},
+      "date": "2025-12-12T15:09:51.275Z"
+    },
+    {
+      "id": "c1abcfbb-b292-4f20-8abe-135791f1df78",
+      "type": "expense",
+      "amount": 12000,
+      "category": "gym",
+      "note": "yearly subscription",
+      "metadata": {},
+      "date": "2025-12-12T15:09:00.287Z"
+    },
+    {
+      "id": "6ebaca37-2a73-4148-91bb-37cfdcae63b1",
+      "type": "expense",
+      "amount": 2000,
+      "category": "food",
+      "note": "chill",
+      "metadata": {},
+      "date": "2025-12-12T15:06:45.580Z"
+    },
+    {
+      "id": "cb3f3fd9-83e8-4828-bec9-9d7143742c70",
+      "type": "expense",
+      "amount": 5000,
+      "category": "groceries",
+      "note": "montly ration",
+      "metadata": {},
+      "date": "2025-12-12T15:02:22.032Z"
+    },
+    {
+      "id": "81769809-eea1-428d-a100-89383468ad4f",
+      "type": "invest",
+      "amount": 1000,
+      "category": "investment",
+      "note": "Buy BLUEMF",
+      "date": "2025-12-12T15:01:36.512Z",
+      "metadata": {
+        "symbol": "BLUEMF",
+        "units": 6.6533599467731195
+      }
+    },
+    {
+      "id": "7dfc9c9c-1d95-4ca6-957c-89ec22bb7ecd",
+      "type": "invest",
+      "amount": 1000,
+      "category": "investment",
+      "note": "Buy NITYA.IN",
+      "date": "2025-12-12T15:01:28.757Z",
+      "metadata": {
+        "symbol": "NITYA.IN",
+        "units": 0.8329862557267805
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "id": "581a6319-c431-4ac9-89c1-bfec0eadd8b8",
+      "name": "food",
+      "limit": 5000,
+      "spent": 2000,
+      "createdAt": "2025-12-12T15:00:19.041Z"
+    },
+    {
+      "id": "77616f81-2233-4655-be7c-af1e266c369d",
+      "name": "",
+      "limit": 0,
+      "spent": 0,
+      "createdAt": "2025-12-12T15:09:11.347Z"
+    },
+    {
+      "id": "ceac0921-39d5-4506-a8ee-7a534bd7e090",
+      "name": "travelling",
+      "limit": 3000,
+      "spent": 19000,
+      "createdAt": "2025-12-12T15:09:31.147Z"
+    }
+  ],
+  "goals": [],
+  "investments": {
+    "stocks": [
+      {
+        "symbol": "NITYA.IN",
+        "name": "Nityalxmi Corp",
+        "price": 1200.5
+      },
+      {
+        "symbol": "BLUEMF",
+        "name": "Blue Mutual Fund",
+        "price": 150.3
+      }
+    ],
+    "portfolio": [
+      {
+        "id": "130b3dc0-3b65-443a-8376-a7cd82f8742f",
+        "symbol": "NITYA.IN",
+        "name": "Nityalxmi Corp",
+        "units": 0.8329862557267805,
+        "avgPrice": 1200.5,
+        "invested": 1000,
+        "date": "2025-12-12T15:01:28.757Z"
+      },
+      {
+        "id": "d261c62f-40d4-45a0-9e54-64114a34317d",
+        "symbol": "BLUEMF",
+        "name": "Blue Mutual Fund",
+        "units": 6.6533599467731195,
+        "avgPrice": 150.3,
+        "invested": 1000,
+        "date": "2025-12-12T15:01:36.512Z"
+      },
+      {
+        "id": "7ff95fd4-1ac2-41cd-a2fd-6742cf6886e5",
+        "symbol": "BLUEMF",
+        "name": "Blue Mutual Fund",
+        "units": 6.6533599467731195,
+        "avgPrice": 150.3,
+        "invested": 1000,
+        "date": "2025-12-12T15:10:06.292Z"
+      },
+      {
+        "id": "a66faedd-8c98-43fa-afb0-a55166a8afc6",
+        "symbol": "NITYA.IN",
+        "name": "Nityalxmi Corp",
+        "units": 1.2494793835901707,
+        "avgPrice": 1200.5,
+        "invested": 1500,
+        "date": "2025-12-14T05:43:29.036Z"
+      },
+      {
+        "id": "91c95b62-4544-4123-8cc5-f8edfdafce56",
+        "symbol": "BLUEMF",
+        "name": "Blue Mutual Fund",
+        "units": 66.5335994677312,
+        "avgPrice": 150.3,
+        "invested": 10000,
+        "date": "2025-12-14T09:13:01.867Z"
+      }
+    ]
+  },
+  "sips": [],
+  "ocr_logs": [],
+  "fraud_logs": [],
+  "family": [
+    {
+      "id": "fam_1765703640294",
+      "name": "sanskar",
+      "email": "1024147@comp.fcrit.ac.in",
+      "role": "child",
+      "approved": true,
+      "createdAt": "2025-12-14T09:14:00.294Z",
+      "transactions": []
+    },
+    {
+      "id": "fam_1765691088623",
+      "name": "suraj",
+      "email": "1024147@comp.fcrit.ac.in",
+      "role": "child",
+      "approved": true,
+      "createdAt": "2025-12-14T05:44:48.623Z",
+      "transactions": []
+    },
+    {
+      "id": "fam_1765552237499",
+      "name": "mayuresh",
+      "email": "sanskar0912gharal@gmail.com",
+      "role": "member",
+      "approved": true,
+      "createdAt": "2025-12-12T15:10:37.499Z",
+      "transactions": []
+    },
+    {
+      "id": "fam_1765551669604",
+      "name": "swastik",
+      "email": "1024147@comp.fcrit.ac.in",
+      "role": "member",
+      "approved": true,
+      "createdAt": "2025-12-12T15:01:09.604Z",
+      "transactions": []
+    },
+    {
+      "id": "fam_1765551650578",
+      "name": "sanskar",
+      "email": "sanskar0912gharal@gmail.com",
+      "role": "child",
+      "approved": true,
+      "createdAt": "2025-12-12T15:00:50.578Z",
+      "transactions": []
+    }
+  ]
+}
